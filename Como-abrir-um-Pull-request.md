@@ -13,3 +13,13 @@ Dê um titulo para o seu pull request. e adicione a descrição o que foi feito 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/33395706-80c8-48d4-a143-123efba18e95)
 
 Após adicionar titulo e descrição, clique em create pull request
+
+
+<b>
+<b>
+
+No botão verde escrito "Merge pull request" clique na seta à direita e selecione "Squash and merge"
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/631bc985-e061-48bf-b302-754a14b249b9)
+
+
