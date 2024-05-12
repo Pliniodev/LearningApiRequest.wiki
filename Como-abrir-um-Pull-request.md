@@ -23,3 +23,11 @@ No botão verde escrito "Merge pull request" clique na seta à direita e selecio
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/631bc985-e061-48bf-b302-754a14b249b9)
 
 
+### Clique em "Squash and merge"
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/7e53d970-2337-424d-a5b1-866feb350d83)
+
+
+### Clique em "Confirm Squash and merge"
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/8cbb212a-0b2f-466e-ab69-b62e52da7479)
