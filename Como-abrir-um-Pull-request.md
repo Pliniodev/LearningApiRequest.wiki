@@ -31,3 +31,11 @@ No botão verde escrito "Merge pull request" clique na seta à direita e selecio
 ### Clique em "Confirm Squash and merge"
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/8cbb212a-0b2f-466e-ab69-b62e52da7479)
+
+PRONTO!!!
+Como agora vc já mergeou seu PR na branch principal vc já pode deletar sua branch
+
+Clique em delete branch
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/b92709b3-4004-4f62-95eb-b26c016a065d)
+
