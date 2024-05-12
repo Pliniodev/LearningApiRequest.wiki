@@ -2,8 +2,14 @@ Ao fazer o push dos commits da sua branch, vc precisará abrir um pull request p
 
 vá para o repositório do seu projeto no github e clique na aba pull requests
 
-se vc já fez o push, vc irá ver um botão verde como esse 
+se vc já fez o push, vc irá ver um botão verde como esse abaixo
+
+### clique em compare & pull request 
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/45799141-fc56-4df5-b754-95e382ccc551)
 
-clique em compare & pull request
+Dê um titulo para o seu pull request. e adicione a descrição o que foi feito nos commits que vc subiu para essa branch.
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/33395706-80c8-48d4-a143-123efba18e95)
+
+Após adicionar titulo e descrição, clique em create pull request
