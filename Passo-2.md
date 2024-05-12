@@ -1,0 +1,16 @@
+A partir desse passo sempre iremos abrir uma nova branch pra subir nossos commits. Dessa forma vc irá praticar o uso do github.
+
+Veja:
+
+[Como criar uma nova branch pelo android studio](https://github.com/Pliniodev/LearningApiRequest/wiki/Como-criar-uma-branch-pelo-android-studio)
+
+Como commitar
+
+# Passo 2 - Network
+
+Pra fazer nossa comunicação com a api precisamos utilizar a biblioteca Retrofit. Esse segundo passo consiste no build do retrofit.
+
+Algumas informações importantes
+
+1. [Doc da api que iremos utilizar](https://dog.ceo/dog-api/)
+2. Base url -> https://dog.ceo/api/
