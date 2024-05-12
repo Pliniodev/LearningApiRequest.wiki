@@ -6,7 +6,7 @@ Veja:
 
 Como commitar
 
-# Passo 2 - Network
+# Network
 
 Pra fazer nossa comunicação com a api precisamos utilizar a biblioteca Retrofit. Esse segundo passo consiste no build do retrofit.
 
@@ -14,3 +14,6 @@ Algumas informações importantes
 
 1. [Doc da api que iremos utilizar](https://dog.ceo/dog-api/)
 2. Base url -> https://dog.ceo/api/
+
+Passo a passo
+1. Configure o arquivo libs.versions.toml
