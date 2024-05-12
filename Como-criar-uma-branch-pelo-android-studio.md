@@ -17,6 +17,6 @@ Pra saber em qual branch está pela IDE você pode olhar no canto superior esque
 
 Nesse caso eu estou na branch "chore/network"
 
-![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/d2f5dadf-5b86-40d2-a4f0-3c547ea36205)
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/2fbc4861-9808-4673-b189-49735b1198af)
 
 Podemos seguir com nossos commits :)
