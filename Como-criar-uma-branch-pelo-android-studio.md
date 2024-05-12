@@ -1,12 +1,12 @@
 # Passo 1
 
-![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/7061311d-cfe0-4802-95cb-147a78356554)
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/c0fb5704-07da-45e0-bbd1-31326386f64a)
 
 # Passo 2 - Dê um nome a sua nova branch
 
-Dê um nome a sua nova branch e clique em create
+Dê um nome a sua nova branch que faça sentido com o que vc irá fazer e clique em create
 
-![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/28cbcf37-2665-4ecd-8e61-c89e0c9c36ac)
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/635ff9ad-8ccb-457c-aace-be2ae091060a)
 
 Pronto, ao clicar em create a IDE irá criar uma nova branch e automaticamente fará um `git checkout` pra ela. 
 Agora estamos fora da branch main, e tudo que commitarmos e subirmos (push) pra essa branch não irá pra branch principal, a `main`.
