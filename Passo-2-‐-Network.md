@@ -15,5 +15,10 @@ Algumas informações importantes
 1. [Doc da api que iremos utilizar](https://dog.ceo/dog-api/)
 2. Base url -> https://dog.ceo/api/
 
+# Configurando o Retrofit
+Você pode ver as modificações feitas nessa etapa, [neste pull request](https://github.com/Pliniodev/LearningApiRequest/pull/1/files)
+
 Passo a passo
 1. Configure o arquivo libs.versions.toml
+2. Adicione as dependências das bibliotecas necessárias no seu arquivo build.gradle
+3. Configure o Retrofit.
