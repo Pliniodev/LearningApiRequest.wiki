@@ -19,7 +19,7 @@ Copie o template desse arquivo e cole no seu arquivo .gitignore (no nivel do app
 
 4. Crie seu repositório público
 
-![Captura de Tela 2024-05-12 às 09 44 41](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/b88d44c3-075f-44dd-ac25-df597b209c7a)
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/5cec1aa4-882e-4581-87d4-5f7cdb93c3ee)
 
 Commit suas alterações e faça push para o seu repositório
 
