@@ -18,6 +18,8 @@ Algumas informações importantes
 # Configurando o Retrofit
 Você pode ver as modificações feitas nessa etapa, [neste pull request](https://github.com/Pliniodev/LearningApiRequest/pull/1/files)
 
+[Como ler o diff de um pull request](https://github.com/Pliniodev/LearningApiRequest/wiki/Como-ler-o-diff-de-um-pull-request)
+
 Passo a passo
 1. Crie sua branch
 2. Configure o arquivo libs.versions.toml. 
