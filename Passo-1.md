@@ -13,7 +13,7 @@ Verifique se está criando um projeto utilizando o Version catalogs
 
 
 3. Altere seu arquivo .gitignore.
-Copie o template desse arquivo e cole no seu arquivo .gitignore (no nivel do app)
+Copie o template desse arquivo e cole no seu arquivo .gitignore (O gitignore que está no diretório principal)
 
 [veja o arquivo aqui](https://github.com/Pliniodev/LearningApiRequest/blob/main/.gitignore)
 
