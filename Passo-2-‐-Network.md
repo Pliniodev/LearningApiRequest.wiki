@@ -20,7 +20,7 @@ Você pode ver as modificações feitas nessa etapa, [neste pull request](https:
 
 Passo a passo
 1. Crie sua branch
-2. Configure o arquivo libs.versions.toml1. 
+2. Configure o arquivo libs.versions.toml. 
 3. Adicione as dependências das bibliotecas necessárias no seu arquivo build.gradle
 4. Dê um Sync no seu projeto
 5. Configure o Retrofit. Verifique se tudo está compilando.
