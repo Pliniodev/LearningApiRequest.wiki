@@ -4,7 +4,7 @@ Vamos configurar a injeção de dependência com a biblioteca Koin
 
 Passo a passo
 
-Olhe as modificações feitas nesse pull request
+Olhe as modificações que iremos fazer nesse pull request
 
 1. Crie uma nova branch
 2. Adicione a biblioteca do koin no arquivo libs.versions.toml
