@@ -19,6 +19,11 @@ Algumas informações importantes
 Você pode ver as modificações feitas nessa etapa, [neste pull request](https://github.com/Pliniodev/LearningApiRequest/pull/1/files)
 
 Passo a passo
-1. Configure o arquivo libs.versions.toml
-2. Adicione as dependências das bibliotecas necessárias no seu arquivo build.gradle
-3. Configure o Retrofit.
+1. Crie sua branch
+2. Configure o arquivo libs.versions.toml1. 
+3. Adicione as dependências das bibliotecas necessárias no seu arquivo build.gradle
+4. Dê um Sync no seu projeto
+5. Configure o Retrofit. Verifique se tudo está compilando.
+6. "Commite" suas alterações
+7. Faça o push
+8. Vá para o próximo passo.
