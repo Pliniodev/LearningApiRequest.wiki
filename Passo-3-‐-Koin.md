@@ -4,12 +4,20 @@ Vamos configurar a injeção de dependência com a biblioteca Koin
 
 Passo a passo
 
+Olhe as modificações feitas nesse pull request
+
 1. Crie uma nova branch
 2. Adicione a biblioteca do koin no arquivo libs.versions.toml
 3. Adicione a implementação da biblioteca Koin no seu arquivo build.gradle
 4. Sync seu projeto
 5. Crie uma classe aplication que será responsável por inicializar o Koin
 6. Referencie esse arquivo no seu arquivo androidManifest.xml
+7. Crie uma variável que irá receber um módulo do koin (pense no módulo como uma separação)
+8. Nesse módulo adicione um singleton do Retrofit. Vamos precisar injetar ele mais tarde em outro local.
+9. Commite suas alterações
+10. Abra seu Pull Request 
+11. Mergeie seu PR
+12. Vá para o próximo passo
 
 
 ### Referências
