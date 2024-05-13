@@ -24,11 +24,11 @@ Olhe as modificações que iremos fazer [nesse pull request](https://github.com/
 
 ### Referências
 
-### Passo 5
+Passo 5
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/74119d8c-ab38-490a-9d47-37c55002f5bf)
 
-### Passo 6
+Passo 6
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/89ea9a3c-4210-4775-b936-c9d812970dfb)
 
