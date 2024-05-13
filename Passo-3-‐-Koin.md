@@ -5,6 +5,7 @@ Vamos configurar a injeção de dependência com a biblioteca Koin
 Passo a passo
 
 Olhe as modificações que iremos fazer [nesse pull request](https://github.com/Pliniodev/LearningApiRequest/pull/2/files)
+[Como ler o diff de um pull request](https://github.com/Pliniodev/LearningApiRequest/wiki/Como-ler-o-diff-de-um-pull-request)
 
 1. Crie uma nova branch
 2. Adicione a biblioteca do koin no arquivo libs.versions.toml
