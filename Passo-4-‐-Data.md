@@ -27,11 +27,13 @@ Para esse projeto iremos utilizar apenas o campo `message`
 
 5. Crie a data class response
 
-6. Crie a interface gateway que irá retornar nossa data class response. Essa classe ...
+6. Crie a interface gateway que irá retornar nossa data class response.
 
-7. Crie a interface do repositório
+7. No arquivo `networkModule` precisamos prover uma dependência do gateway que iremos usar a seguir.
 
-8. Crie a classe do repositório
+7. Crie a classe repositório injetando a api no construtor -> `private val api: DogsGateway`
 
+8. Crie a função suspensa que irá retornar a resposta da api. Vamos mapear para a camada de domínio no próximo passo.
 
-Vamos 
+### Pronto. Finalizamos mais esse passo. 
+Faça seu commit, push, crie o pull request e mergeei as alterações na sua master.
