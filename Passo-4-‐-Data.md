@@ -36,4 +36,10 @@ Para esse projeto iremos utilizar apenas o campo `message`
 8. Crie a função suspensa que irá retornar a resposta da api. Vamos mapear para a camada de domínio no próximo passo.
 
 ### Pronto. Finalizamos mais esse passo. 
+
+Assim ficou a estrutura de pastas após as modificações
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/bfd70776-3652-408c-8ee8-ab81fe2c473f)
+
+
 Faça seu commit, push, crie o pull request e mergeei as alterações na sua master.
