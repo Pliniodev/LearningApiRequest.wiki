@@ -23,7 +23,7 @@ Para esse projeto iremos utilizar apenas o campo `message`
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/ef3e2a43-b0e5-4235-ac06-98bff0fcfe0b)
 
-4. Identificado o que iremos utilizar. Agora vamos para o código. Veja nesse pull request o código feito nesta etapa.
+4. Identificado o que iremos utilizar. Agora vamos para o código. Veja nesse pull request o código feito nesta etapa. Ele ficará dentro do pacote `data`
 
 5. Crie a data class response
 
