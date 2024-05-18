@@ -23,17 +23,17 @@ Para esse projeto iremos utilizar apenas o campo `message`
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/ef3e2a43-b0e5-4235-ac06-98bff0fcfe0b)
 
-4. Identificado o que iremos utilizar. Agora vamos para o código. Veja [nesse pull request](https://github.com/Pliniodev/LearningApiRequest/pull/3/files) o código feito nesta etapa. Ele ficará dentro do pacote `data`
+**4. Identificado o que iremos utilizar. Agora vamos para o código. Veja [nesse pull request](https://github.com/Pliniodev/LearningApiRequest/pull/3/files) o código feito nesta etapa. Ele ficará dentro do pacote `data`**
 
-5. Crie a data class response
+**5. Crie a data class response**
 
-6. Crie a interface gateway que irá retornar nossa data class response.
+**6. Crie a interface gateway que irá retornar nossa data class response.**
 
-7. No arquivo `networkModule` precisamos prover uma dependência do gateway que iremos usar a seguir.
+**7. No arquivo `networkModule` precisamos prover uma dependência do gateway que iremos usar a seguir.**
 
-7. Crie a classe repositório injetando a api no construtor -> `private val api: DogsGateway`
+**7. Crie a classe repositório injetando a api no construtor -> `private val api: DogsGateway`**
 
-8. Crie a função suspensa que irá retornar a resposta da api. Vamos mapear para a camada de domínio no próximo passo.
+**8. Crie a função suspensa que irá retornar a resposta da api. Vamos mapear para a camada de domínio no próximo passo.**
 
 ### Pronto. Finalizamos mais esse passo. 
 
