@@ -8,6 +8,7 @@ Nela precisamos ter:
 Vamos iniciar. 
 
 **1. Crie sua branch e nomeie como `data`**
+
 **2. Crie seu pacote data como na imagem abaixo**
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/1db23ab4-fd4e-4c64-ad2d-c4f5b4633a12)
@@ -21,3 +22,16 @@ O campo `message` que retorna uma string (url da imagem que usaremos pra exibir 
 Para esse projeto iremos utilizar apenas o campo `message`
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/ef3e2a43-b0e5-4235-ac06-98bff0fcfe0b)
+
+4. Identificado o que iremos utilizar. Agora vamos para o código. Veja nesse pull request o código feito nesta etapa.
+
+5. Crie a data class response
+
+6. Crie a interface gateway que irá retornar nossa data class response. Essa classe ...
+
+7. Crie a interface do repositório
+
+8. Crie a classe do repositório
+
+
+Vamos 
