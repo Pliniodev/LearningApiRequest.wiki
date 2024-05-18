@@ -1,0 +1,9 @@
+## Ajuda
+* [Como abrir um pull request](https://github.com/Pliniodev/LearningApiRequest/wiki/Como-abrir-um-Pull-request)
+* [Como criar uma branch](https://github.com/Pliniodev/LearningApiRequest/wiki/Como-criar-uma-branch-pelo-android-studio)
+* [Como ler o diff de um pull request](https://github.com/Pliniodev/LearningApiRequest/wiki/Como-ler-o-diff-de-um-pull-request)
+
+## Passo a passo
+* [Passo 1 - Inicio](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-1)
+* [Passo 2 - Network](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-2-%E2%80%90-Network)
+* [Passo 3 - Koin](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-3-%E2%80%90-Koin)
