@@ -72,7 +72,8 @@ Fim.
 
 Como está nosso projeto ->
 
-![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/dcd3474c-93d0-493a-aff1-d3ad4c4771c0)
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/5701c0f6-0932-4432-91cc-76875bcc4f6f)
+
 
 
 "Commite", crie o PR, mergei o PR, faça o checkout pra sua master, atualize sua master. Siga para o próximo passo. 
