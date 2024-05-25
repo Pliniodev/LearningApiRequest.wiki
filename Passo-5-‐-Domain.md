@@ -1,5 +1,7 @@
 Nesse passo vamos começar a nossa camada de domínio, essa camada é responsável por guardar as regras de negócio do nosso app. 
 
+Você pode encontrar as modificações feitas no meu pr aqui
+
 Obs.: Para o nosso caso essa camada poderia ser omitida já que não temos nenhuma regra de negócio para implementar no nosso response. Mas para praticarmos e para que você tenha um exemplo de como seria essa implementação, vamos adicionar essa camada.
 
 Primeiro o de sempre. Crie sua branch.
@@ -65,6 +67,10 @@ Aqui só precisamos atualizar nosso single no dataModule do koin, adicionando o 
 ```kotlin
 single<DogsRepository> { DogsRepositoryImpl(api = get()) }
 ```
+
+Fim.
+
+"Commite", crie o PR, mergei o PR, faça o checkout pra sua master, atualize sua master. Siga para o próximo passo. 
 
 
 
