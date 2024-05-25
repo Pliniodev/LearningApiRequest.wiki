@@ -42,6 +42,11 @@ object DogsMapper {
 }
 ```
 
+Agora ajuste a nossa função no repositório
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/323f3663-dbd2-421b-9cd3-e19a991d69f1)
+
+
 
 
 
