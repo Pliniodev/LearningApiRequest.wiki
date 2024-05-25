@@ -42,10 +42,20 @@ object DogsMapper {
 }
 ```
 
-Agora ajuste a nossa função no repositório
+Agora ajuste a nossa função no repositório, utilizando o mapper que criamos.
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/323f3663-dbd2-421b-9cd3-e19a991d69f1)
 
+
+***
+
+
+## Vamos observar como nossa arquitetura está, e como estão separadas as responsabilidades.
+
+- A camada de data contém nossa classe response, e nosso repositório. São responsáveis por pegar os dados brutos da api.
+- Ainda na camada de data temos o mapper, responsável por transformar o objeto do response da api para o objeto do domínio.
+- Na camada de domínio temos o objeto que contém nossa informação.
+- Observe as classes com calma e tente entender como elas estão interagindo.
 
 
 
