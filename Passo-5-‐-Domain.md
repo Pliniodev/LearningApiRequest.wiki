@@ -1,4 +1,3 @@
-# Passo 5 - Domain
 Nesse passo vamos começar a nossa camada de domínio, essa camada é responsável por guardar as regras de negócio do nosso app. 
 
 Obs.: Para o nosso caso essa camada poderia ser omitida já que não temos nenhuma regra de negócio para implementar no nosso response. Mas para praticarmos e para que você tenha um exemplo de como seria essa implementação, vamos adicionar essa camada.
@@ -57,10 +56,15 @@ Agora ajuste a nossa função no repositório, utilizando o mapper que criamos.
 - Na camada de domínio temos o objeto que contém nossa informação.
 - Observe as classes com calma e tente entender como elas estão interagindo.
 
+Vamos prosseguir. 
 
+### Injeção de dependência.
 
+Aqui só precisamos atualizar nosso single no dataModule do koin, adicionando o `<DogsRepository>`. Assim sempre que alguma classe injetar nossa interface DogsRepository o app irá identificar que é essa implementação {aqui} que ele deve utilizar.
 
-
+```kotlin
+single<DogsRepository> { DogsRepositoryImpl(api = get()) }
+```
 
 
 
