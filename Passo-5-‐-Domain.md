@@ -1,6 +1,6 @@
 Nesse passo vamos começar a nossa camada de domínio, essa camada é responsável por guardar as regras de negócio do nosso app. 
 
-Você pode encontrar as modificações feitas no meu pr aqui
+[Você pode encontrar as modificações desse passo no meu pr aqui](https://github.com/Pliniodev/LearningApiRequest/pull/4/files)
 
 Obs.: Para o nosso caso essa camada poderia ser omitida já que não temos nenhuma regra de negócio para implementar no nosso response. Mas para praticarmos e para que você tenha um exemplo de como seria essa implementação, vamos adicionar essa camada.
 
