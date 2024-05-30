@@ -42,4 +42,6 @@ Manter a data class HomeState no mesmo arquivo da viewModel é opcional.
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/fb402335-ef6a-400a-9b2b-05dcf41e3081)
 
+### Criando a função que faz a requisição na api
+
 
