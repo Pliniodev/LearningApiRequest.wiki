@@ -73,4 +73,7 @@ _homeState.value = _homeState.value.copy(
 )
 ```
 
+Fim! 
+Faça o mesmo de sempre e siga para o próximo passo, onde iremos exibir a imagem na tela.
+
 
