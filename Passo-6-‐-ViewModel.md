@@ -20,5 +20,22 @@ Adicione o modulo no init do koin, na classe Application
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/965cafdb-25cd-496b-a1e5-0e410fec35ab)
 
 
+### Criando o estado 
+
+Precisamos criar a data classe que será responsável por guardar o estado da tela que iremos criar no próximo passo.
+Será uma tela simples por enquanto, então só precisamos de duas informações para guardar.
+
+isLoading = Enquanto a nossa requisição é feita mostraremos o estado de carregamento, quando a requisição terminar vamos parar de mostrar o carregamento e vamos mostrar a imagem do dog que a api vai nos retornar.
+
+imageUrl = URL da imagem que a api nos dá.
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/d6acc0c4-7f49-4b15-a514-5efb1878cdad)
+
+Repare que também definimos um estado padrão para cada campo ex: no caso de loading definimos que essa variável deve iniciar como false.
+Isso é importante pois estamos utilizando um StateFlow, que precisa de um estado inicial.
+
+Para saber mais sobre StateFlow e SharedFlow, leia [esse artigo](https://medium.com/appcent/stateflow-and-sharedflow-389b5f1dbd11#:~:text=StateFlow%20vs%20SharedFlow&text=StateFlow%20only%20emits%20the%20latest,emit%20previous%20values%20as%20well.&text=StateFlow%20emits%20consecutively%20repeating%20values,all%20values%20without%20any%20condition.)
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/fb402335-ef6a-400a-9b2b-05dcf41e3081)
 
 
