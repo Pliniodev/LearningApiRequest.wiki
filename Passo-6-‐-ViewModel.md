@@ -48,5 +48,9 @@ Para entender o que é o viewModelScope, launch, Dispatchers veja -> [Elementos 
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/077a0e63-f4f8-40c4-a800-e609f086b76a)
 
+Explicando linha a linha da função
+
+![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/871a006f-2c5f-4810-a3b5-8a6e5c02925e)
+
 
 
