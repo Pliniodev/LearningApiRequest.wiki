@@ -1,5 +1,7 @@
 Nessa etapa vamos conectar nosso repositório com a viewModel. Esse é o início da camada de UI (User Interface)
 
+[As modificações feitas estão nesse PR, em `Files changed`](https://github.com/Pliniodev/LearningApiRequest/pull/5)
+
 ### Organizando
 Dentro do pacote UI crie um pacote chamado home. Nele crie o arquivo da nossa viewModel.
 Ela vai se chamar HomeViewModel
