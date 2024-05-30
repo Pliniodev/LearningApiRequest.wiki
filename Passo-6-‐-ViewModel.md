@@ -44,7 +44,7 @@ Manter a data class HomeState no mesmo arquivo da viewModel é opcional.
 
 ### Criando a função que faz a requisição na api
 
-Para entender o que é o viewModelScope, launch, Dispatchers veja -> Elementos comuns da viewModel
+Para entender o que é o viewModelScope, launch, Dispatchers veja -> [Elementos comuns da viewModel](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-6-%E2%80%90-ViewModel)
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/077a0e63-f4f8-40c4-a800-e609f086b76a)
 
