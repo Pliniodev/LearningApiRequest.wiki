@@ -36,6 +36,10 @@ Isso é importante pois estamos utilizando um StateFlow, que precisa de um estad
 
 Para saber mais sobre StateFlow e SharedFlow, leia [esse artigo](https://medium.com/appcent/stateflow-and-sharedflow-389b5f1dbd11#:~:text=StateFlow%20vs%20SharedFlow&text=StateFlow%20only%20emits%20the%20latest,emit%20previous%20values%20as%20well.&text=StateFlow%20emits%20consecutively%20repeating%20values,all%20values%20without%20any%20condition.)
 
+Adicionando a nossa variável com o estado, o arquivo da viewModel ficará assim.
+
+Manter a data class HomeState no mesmo arquivo da viewModel é opcional.
+
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/fb402335-ef6a-400a-9b2b-05dcf41e3081)
 
 
