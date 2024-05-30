@@ -52,5 +52,25 @@ Explicando linha a linha da função
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/871a006f-2c5f-4810-a3b5-8a6e5c02925e)
 
+Linha 25 - Emitimos o estado inicial de loading para true, isso vai permitir exibirmos na tela o carregamento (CircleProgress que veremos nos próximos passos)
+
+Linha 26 - A variável do irá receber o resultado da requisição feita na função `getRandomDog` do nosso repositório. Essa função retorna um objeto Dog que criamos nas etapas anteriores.
+
+Linhas 28 a 31 - dizemos que vamos emitir um novo estado, porém como já emitimos um estado anteriormente com uma instância de HomeState, vamos pegar uma copia dessa instância e atualizaremos os dados dela. Isso evita alguns possíveis problemas que podem ocorrer devido a criação de várias instâncias diferentes de `HomeState` .
+
+Então ao invés de fazermos 
+
+```kotlin
+_homeState.emit(HomeState(isLoading = false, dogImageUrl = dog.message))
+``` 
+
+Criamos uma copia do estado existente 
+
+```kotlin
+_homeState.value = _homeState.value.copy(
+    dogImageUrl = dog.message,
+    isLoading = false,
+)
+```
 
 
