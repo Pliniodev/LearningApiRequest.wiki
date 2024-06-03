@@ -10,7 +10,7 @@ Por que você precisa usar Dispatchers?
 
 **Controle de Threads**: Ao usar corrotinas, você pode escrever código assíncrono sem precisar gerenciar manualmente as threads. Os Dispatchers lidam com a atribuição de tarefas a threads adequadas, o que simplifica o código e melhora o desempenho.
 
-**Evitar bloqueios**: Ao usar Dispatchers.IO, por exemplo, as operações de I/O são executadas em threads separadas, permitindo que a thread principal permaneça responsiva. Isso evita bloqueios e travamentos na interface do usuário.
+**Evitar bloqueios**: Ao usar Dispatchers.IO, por exemplo, as operações de I/O (input e output) são executadas em threads separadas, permitindo que a thread principal permaneça responsiva. Isso evita bloqueios e travamentos na interface do usuário.
 
 **Manter a responsividade da UI**: Usar Dispatchers.Main garante que operações que atualizam a interface do usuário sejam executadas no thread principal, mantendo a responsividade da UI.
 
