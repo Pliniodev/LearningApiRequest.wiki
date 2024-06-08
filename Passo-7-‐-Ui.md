@@ -16,7 +16,7 @@ Atualize sua master (pull) crie a branch... você já sabe.
 
 ### Agora podemos continuar!
 
-Nesse passo vamos o objetivo é chegar a esse resultado. Exibir uma imagem de um cachorro, através da url que recebemos da api.
+Nesse passo nosso objetivo é chegar a esse resultado. Exibir uma imagem de um cachorro, através da url que recebemos da api.
 A cada vez que o app abrir o app irá exibir uma imagem diferente pq a api tráz uma url randômica.
 
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/c3c73b5b-9e78-4457-ac75-47a77843dfd5)
