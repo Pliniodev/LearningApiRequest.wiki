@@ -9,7 +9,7 @@ Adiciona a biblioteca ao arquivo `libs.versions.toml`, adicionando a referência
 coil = "2.6.0"
 
 
-coil = { group = "io.coil-kt:coil-compose", name = "coil" }
+coil = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil"}
 ```
 
 Após isso adiciona ao build.gradle.kt do módulo
