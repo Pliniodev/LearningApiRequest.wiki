@@ -93,7 +93,7 @@ LaunchedEffect(key1 = Unit) {
 ```
 
 4. Criamos a função HomeContent apenas para organização, isso é comum no compose.
-
+```kotlin
 @Composable
 private fun HomeContent(
     imageUrl: String,
@@ -102,3 +102,7 @@ private fun HomeContent(
         DogCard(url = imageUrl)
     }
 }
+```
+
+### Fim
+commit, pull request...vc já sabe.
