@@ -1,7 +1,7 @@
 Vamos começar a criar nossa tela. Ela será simples por enquanto, apenas vamos exibir uma imagem randômica de um cachorro.
 
 
-Antes de tudo vamos fazer alguns ajustes no código (Pra entender melhor veja as alterações)
+### Antes de tudo vamos fazer alguns ajustes no código (Pra entender melhor veja as alterações)
 
 1. Na interface DogsGateway remova a primeira barra (/) do endpoint.
 2. No `viewModelModule` altere o tipo de injeção de `single` para `viewModel`.
@@ -11,7 +11,7 @@ Antes de tudo vamos fazer alguns ajustes no código (Pra entender melhor veja as
 <uses-permission android:name="android.permission.INTERNET" />
 ```
 
-Agora podemos continuar!
+### Agora podemos continuar!
 
 Nesse passo vamos o objetivo é chegar a esse resultado. Exibir uma imagem de um cachorro, através da url que recebemos da api.
 A cada vez que o app abrir o app irá exibir uma imagem diferente pq a api tráz uma url randômica.
@@ -32,10 +32,32 @@ coil = { group = "io.coil-kt", name = "coil", version.ref = "coil"}
 coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil"}
 ```
 
-Após isso adiciona ao build.gradle.kt do módulo
+Após isso adicione ao build.gradle.kt do módulo
 
 ```kotlin
 implementation(libs.coil)
 ```
 
+### Compose
 
+Crie um arquivo separado e crie a seguinte função composable.
+
+```kotlin
+@Composable
+fun DogCard(url: String) {
+    Card(
+        modifier = Modifier.padding(12.dp),
+        shape = RoundedCornerShape(12.dp),
+    ) {
+        AsyncImage(
+            model = url,
+            contentDescription = null,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(10.dp)
+                .clip(RoundedCornerShape(12.dp)),
+            contentScale = ContentScale.FillWidth
+        )
+    }
+}
+```
