@@ -1,5 +1,6 @@
 Vamos começar a criar nossa tela. Ela será simples por enquanto, apenas vamos exibir uma imagem randômica de um cachorro.
 
+Atualize sua master (pull) crie a branch... você já sabe.
 
 ### Antes de tudo vamos fazer alguns ajustes no código (Pra entender melhor veja as alterações)
 
@@ -68,6 +69,36 @@ fun DogCard(url: String) {
 }
 ```
 
-
-
 Explicando, essa função é apenas um card com a função `AsyncImage` do coil dentro dele, e quando ele renderiza na tela, ele irá exibir nosso objetivo que é a imagem do cachorro.
+
+### A main activity
+
+Agora siga sempre as modificações do pr para não se perder. Aqui só vou explicar o que cada coisa faz.
+
+1. Injete a dependência da viewmodel dentro do `setContent`
+```kotlin
+ val viewModel = koinViewModel<HomeViewModel>()
+```
+
+2. Precisamos de uma variável que colete o estado mais atual da nossa classe homeState. Para isso é usado o `collectAsState`, sempre que alguma alteração é realizada nas propriedades do nosso state na viewModel, essa variável state será atualizada com os estados de cada propriedade. 
+```kotlin
+ val state = viewModel.homeState.collectAsState()
+```
+
+3. O LaunchedEffect funciona da seguinte forma, sempre que a (key1) mudar o LaunchedEffect irá rodar o que está dentro do seu escopo `{}`, repare que no nosso caso estamos adicionando `Unit` a key1, isso faz com que o LaunchedEffect rode apenas uma vez quando entramos nessa tela, ou seja a função `getDogImage` da nossa viewModel roda apenas uma vez. Mas poderia ser uma propriedade do state por exemplo, e quando essa propriedade fosse alterada, LaunchedEffect rodaria o que estivesse em seu escopo.  
+```kotlin
+LaunchedEffect(key1 = Unit) {
+    viewModel.getDogImage()
+}
+```
+
+4. Criamos a função HomeContent apenas para organização, isso é comum no compose.
+
+@Composable
+private fun HomeContent(
+    imageUrl: String,
+) {
+    Column {
+        DogCard(url = imageUrl)
+    }
+}
