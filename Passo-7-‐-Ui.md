@@ -2,7 +2,7 @@
 
 Vamos começar a criar nossa tela. Ela será simples por enquanto, apenas vamos exibir uma imagem randômica de um cachorro.
 
-Atualize sua master (pull) crie a branch... você já sabe.
+Lembrando, faça o checkout pra sua master, atualize sua master (pull) crie a branch... você já sabe. Nos próximos passos isso não será mais lembrado :).
 
 ### Antes de tudo vamos fazer alguns ajustes no código (Pra entender melhor veja as alterações)
 
