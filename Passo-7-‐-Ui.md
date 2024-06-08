@@ -41,23 +41,29 @@ implementation(libs.coil)
 ### Compose
 
 Crie um arquivo separado e crie a seguinte função composable.
+**Os comentários são opcionais**
+
+[*Documentação sobre acessibilidade](https://developer.android.com/develop/ui/compose/accessibility?hl=pt-br)
+[Documentação sobre ContentScale e como customizar imagem](https://developer.android.com/develop/ui/compose/graphics/images/customize?hl=pt-br)
 
 ```kotlin
 @Composable
 fun DogCard(url: String) {
     Card(
-        modifier = Modifier.padding(12.dp),
-        shape = RoundedCornerShape(12.dp),
+        modifier = Modifier.padding(12.dp), // Adiciona espaçamento fora do card de 12.dp
+        shape = RoundedCornerShape(12.dp), // arredonda as bordas do card quando maior o dp mais arredondado será. 
     ) {
         AsyncImage(
             model = url,
-            contentDescription = null,
+            contentDescription = null, // serve para acessibilidade*.
             modifier = Modifier
-                .fillMaxWidth()
+                .fillMaxWidth() // a imagem ocupa todo o espaço horizontal da tela possível.
                 .padding(10.dp)
                 .clip(RoundedCornerShape(12.dp)),
-            contentScale = ContentScale.FillWidth
+            contentScale = ContentScale.FillWidth // preenche o espaçamento lateral
         )
     }
 }
 ```
+
+Explicando, essa função é apenas um card com a função `AsyncImage` do coil dentro dele, e quando ele renderiza na tela, ele irá exibir nosso objetivo que é a imagem do cachorro.
