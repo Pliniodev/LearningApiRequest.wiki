@@ -11,3 +11,4 @@
 * [Passo 4 - Data](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-4-%E2%80%90-Data)
 * [Passo 5 - Domain](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-5-%E2%80%90-Domain)
 * [Passo 6 - ViewModel](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-6-%E2%80%90-ViewModel)
+* [Passo 7 - Ui](https://github.com/Pliniodev/LearningApiRequest/wiki/Passo-7-%E2%80%90-Ui)
