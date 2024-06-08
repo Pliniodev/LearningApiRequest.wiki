@@ -1,18 +1,35 @@
 Vamos começar a criar nossa tela. Ela será simples por enquanto, apenas vamos exibir uma imagem randômica de um cachorro.
 
+
+Antes de tudo vamos fazer alguns ajustes no código (Pra entender melhor veja as alterações)
+
+1. Na interface DogsGateway remova a primeira barra (/) do endpoint.
+2. No `viewModelModule` altere o tipo de injeção de `single` para `viewModel`.
+3. No arquivo Manifest do módulo app adicione a linha abaixo. Isso permite que o app tenha acesso a internet.
+ 
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+```
+
+Agora podemos continuar!
+
+Nesse passo vamos o objetivo é chegar a esse resultado. Exibir uma imagem de um cachorro, através da url que recebemos da api.
+A cada vez que o app abrir o app irá exibir uma imagem diferente pq a api tráz uma url randômica.
+
 ![image](https://github.com/Pliniodev/LearningApiRequest/assets/50078639/c3c73b5b-9e78-4457-ac75-47a77843dfd5)
 
 
-Pra isso vamos precisar adicionar a biblioteca coil (`io.coil-kt:coil-compose`) [veja a documentação](https://coil-kt.github.io/coil/compose/) pra mais informações sobre a biblioteca.
+Pra isso vamos precisar adicionar a biblioteca coil (adicionaremos duas referências da mesma lib pq ela está separada em partes) [veja a documentação](https://coil-kt.github.io/coil/compose/) pra mais informações sobre a biblioteca, mas basicamente ela serve pra exibirmos imagens no app a partir de uma url.
 
-Adiciona a biblioteca ao arquivo `libs.versions.toml`, adicionando a referência da versão e o caminho da biblioteca e dê um sync
+Adicione a biblioteca ao arquivo `libs.versions.toml`, adicionando a referência da versão e o caminho da biblioteca e dê um sync
 
 ```kotlin
 
-coil = "2.6.0"
+coil = "2.6.0" //referência da versão ou version.ref
 
 
-coil = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil"}
+coil = { group = "io.coil-kt", name = "coil", version.ref = "coil"} 
+coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil"}
 ```
 
 Após isso adiciona ao build.gradle.kt do módulo
@@ -20,3 +37,5 @@ Após isso adiciona ao build.gradle.kt do módulo
 ```kotlin
 implementation(libs.coil)
 ```
+
+
