@@ -1,3 +1,5 @@
+[PR com as modificações](https://github.com/Pliniodev/LearningApiRequest/pull/6)
+
 Vamos começar a criar nossa tela. Ela será simples por enquanto, apenas vamos exibir uma imagem randômica de um cachorro.
 
 Atualize sua master (pull) crie a branch... você já sabe.
