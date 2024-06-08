@@ -40,10 +40,12 @@ implementation(libs.coil)
 
 ### Compose
 
-Crie um arquivo separado e crie a seguinte função composable.
+Crie um arquivo separado e crie a seguinte função composable. Crie tb um Preview para ele, siga as modificações no pr. ATENÇÂO: No preview a imagem não irá aparecer, apenas o card será exibido
+
 **Os comentários são opcionais**
 
 [*Documentação sobre acessibilidade](https://developer.android.com/develop/ui/compose/accessibility?hl=pt-br)
+
 [Documentação sobre ContentScale e como customizar imagem](https://developer.android.com/develop/ui/compose/graphics/images/customize?hl=pt-br)
 
 ```kotlin
@@ -65,5 +67,7 @@ fun DogCard(url: String) {
     }
 }
 ```
+
+
 
 Explicando, essa função é apenas um card com a função `AsyncImage` do coil dentro dele, e quando ele renderiza na tela, ele irá exibir nosso objetivo que é a imagem do cachorro.
